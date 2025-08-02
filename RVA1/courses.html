@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background-color: #ffffff;
+            color: #000000;
+            margin: 0;
+            padding: 0;
+            font-family: inter;
+        }
+        
+        .text11 {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 50px;
+            background-color: rgb(255, 255, 255);
+            box-shadow: 0 2px 10px rgba(71, 71, 71, 0.1);
+        }
+        
+        .LSP {
+            font-size: 36px;
+            font-weight: bold;
+            color: #0066FF;
+        }
+        
+        .header-text {
+            display: flex;
+            list-style: none;
+        }
+        
+        .header-text li {
+            margin: 0px 40px;
+        }
+        
+        .header-text a {
+            text-decoration: none;
+            color: #000000;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        
+        .header-text {
+            color: #000000;
+        }
+        
+        .signin {
+            width: 200px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .sign {
+            text-align: center;
+            padding: 80px 20px;
+            background-color: #D9D9D9;
+        }
+        
+        .sign h1 {
+            font-size: 50px;
+            margin-bottom: 20px;
+            color: #000000;
+        }
+        
+        .sign p {
+            font-size: 24px;
+            max-width: 1100px;
+            margin: 0 auto 30px;
+            color: #666;
+        }
+        
+        .btn {
+            display: inline-block;
+            background-color: #0053C0;
+            color: white;
+            padding: 12px 30px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 18px;
+        }
+        
+        .btn:hover {
+            background-color: #1e3d6f;
+        }
+        
+        .features {
+            padding: 80px 200px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+         .features-section {
+            padding: 80px 200px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .section-title {
+            text-align: center;
+            font-size: 36px;
+            margin-top: 40px;
+            margin-bottom: 40px;
+            color: #000000;
+        }
+        
+        .boxx11 {
+            display: flex;
+            justify-content: space-between;
+            gap: 90px;
+            flex-wrap: wrap;
+        }
+        
+        .box {
+            flex: 1;
+            min-width: 300px;
+            background-color: white;
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 10px 10px 20px 1px;
+        }
+        
+        .box h3 {
+            font-size: 24px;
+            margin-bottom: 20px;
+            color: #000000;
+        }
+
+        .tech {
+            /* display: flex; */
+            background-color: #79C1EB;
+            padding: 100px 100px;
+            border-radius: 5px;
+        }
+        .CA {
+            /* display: flex; */
+            background-color: #A391EB;
+            padding: 100px 100px;
+            border-radius: 5px;
+        }
+        .lf {
+            background-color: #FDA1A1;
+            padding: 100px 100px;
+            border-radius: 5px;
+        }
+        @media (max-width: 768px) {
+            .text11 {
+                padding: 15px 20px;
+            }
+            
+            .header-text {
+                display: none;
+            }
+            
+            .sign h1 {
+                font-size: 36px;
+            }
+            
+            .sign p {
+                font-size: 18px;
+            }
+            
+            .boxx11 {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+     <div class="redta"></div>
+    <nav class="text11">
+        <div class="LSP">LearnSpecial</div>
+        <ul class="header-text">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="courses.html"><b>Courses</b></a></li>
+            <li><a href="features.html">Features</a></li>
+            <li><a href="">About Us</a></li>
+        </ul>
+        <div class="signin">
+            <a href="login.html"><img src="avatar.png" alt=""></a>
+
+        </div>
+    </nav>
+    
+    <section class="sign">
+        <h1>Accessible Learning for All</h1>
+        <p>Welcome to our learning platform, where we believe that education should be accessible to everyone, empowering individuals of all abilities to thrive and succeed.</p>
+        <a href="#" class="btn">Get Started</a>
+    </section>
+    
+        <h2 class="section-title">Explore Our Courses</h2>
+        <div class="boxx11">
+            <div class="box">
+                <div class="feature-icon">
+                </div>
+                <h3 class="tech">Tech Skills</h3>
+                <h3>Technology Skills</h3>
+                <p>From basic computer literacy to 
+                    advanced programming, tailored for all 
+                    learners. </p>
+            </div>
+            
+            <div class="box">
+                <div class="feature-icon">
+
+                </div>
+                <h3 class="CA">Creative Arts</h3>
+                <h3>Creative Arts</h3>
+                <p>Unleash your creativity with courses in 
+                    digital art, writing, and music. </p>
+            </div>
+            
+            <div class="box">
+                <div class="feature-icon">
+                </div>
+                <h3 class="lf">Life Skills</h3>
+                <h3>Life Skills</h3>
+                <p>Gain practical skills for daily life, from
+                    financial literacy to personal wellness. </p>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
